@@ -29,7 +29,7 @@ Stage 3  (s3 events, most permissive)    ──classified──▶  output
 
 ```bash
 # Build MLSDemux
-git clone <repo_url>
+git clone https://github.com/junhaiqi/MLSDemux/
 cd MLSDemux
 chomd +x install.sh && ./install && cd build # C++17 + CUDA required
 
@@ -116,8 +116,6 @@ cd MLSDemux/
 If you prefer to run the binary directly, set the environment variables manually:
 
 ```bash
-export LD_LIBRARY_PATH="$(pwd)/extern/Pod5/lib:$(pwd)/extern/hdf5/build/lib:${LD_LIBRARY_PATH}"
-export HDF5_PLUGIN_PATH="$(pwd)/extern/hdf5/build/lib"
 ./build/MLSDemux test/test.pod5 -m WDX4_rna004_v1_0 -p ./model -o result.tsv -t 16
 ```
 
