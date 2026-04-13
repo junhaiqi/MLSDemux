@@ -31,7 +31,7 @@ Stage 3  (s3 events, most permissive)    ──classified──▶  output
 # Build MLSDemux
 git clone https://github.com/junhaiqi/MLSDemux/
 cd MLSDemux
-chomd +x install.sh && ./install.sh && cd build # C++17 + CUDA required
+chmod +x install.sh && ./install.sh && cd build # C++17 + CUDA required
 
 # Run demultiplexing with a built-in 4-barcode model
 ./MLSDemux input.pod5 -m WDX4_rna004_v1_0 -o result.tsv -t 16
