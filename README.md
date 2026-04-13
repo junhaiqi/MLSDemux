@@ -127,19 +127,12 @@ Using Docker allows you to create a **fully self-contained environment** that ca
 
 ### 1. Build the Docker Image
 
-> **Note:** The base image `nvidia/cuda:11.8.0-devel-ubuntu22.04` must be pulled from Docker Hub. If your current machine has no internet access, copy the entire project directory to an online machine first, build the image there, and then transfer the exported `.tar` back.
-
 On a machine with internet access:
 
 ```bash
 cd MLSDemux/
-
-# Option A: use the helper script
 chmod +x docker_build_and_save.sh
 ./docker_build_and_save.sh
-
-# Option B: run it manually
-docker build -t mlsdemux:latest .
 ```
 
 ### 2. Save the Image to a Tar Archive
