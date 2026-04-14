@@ -200,7 +200,7 @@ Built-in barcode models are located under `model/`. The model name passed via `-
 
 | Model name | #Samples | Chemistry | Library Type | WDX Barcodes Used |
 |---|---|---|---|---|
-| `WDX2_rna004_v1_0` | 2 | RNA004 | polyA RNA | WDX_bc04, WDX_bc07 |
+| `WDX2_rna004_v1_0` | 2 | RNA004 | polyA RNA | WDX_bc04, WDX_bc05 |
 | `WDX3_rna004_v1_0` | 3 | RNA004 | polyA RNA | WDX_bc03, WDX_bc04, WDX_bc07 |
 | `WDX4_rna004_v1_0` | 4 | RNA004 | polyA RNA | WDX_bc03, WDX_bc04, WDX_bc05, WDX_bc07 |
 | `WDX4b_rna004_v1_0` | 4 | RNA004 | polyA RNA |WDX_bc04, WDX_bc05, WDX_bc07 WDX_bc11 |
