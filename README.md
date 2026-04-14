@@ -43,7 +43,7 @@ chmod +x install.sh && ./install.sh && cd build # C++17 + CUDA required
 ./MLSDemux input.pod5 -m WDX6_rna004_v1_0 -o result.tsv -t 16 -1 500 -2 600 -3 700
 
 # Test example
-./MLSDemux ../test/test.pod5 -m WDX2_rna004_v1_0 -o ../test/mlsd.test.out.tsv
+./MLSDemux ../test/test.pod5 -m WDX4_rna004_v1_0 -o ../test/mlsd.test.out.tsv
 
 ```
 ---
