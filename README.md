@@ -68,8 +68,8 @@ chmod +x install.sh && ./install.sh && cd build # C++17 + CUDA required
 | Linux | x86-64 |
 | GCC | ≥ 9.4.0 |
 | CMake | ≥ 3.18 |
-| CUDA Toolkit | ≥ 11.2 |
-| NVIDIA Driver | ≥ 460.106.00 |
+| CUDA Toolkit | ≥ 11.8 |
+| NVIDIA Driver | ≥ 520.61.05 |
 | OpenMP | bundled with GCC |
 | libpod5_format | provided in `extern/Pod5/lib/libpod5_format.so` |
 
