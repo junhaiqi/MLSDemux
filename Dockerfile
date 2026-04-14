@@ -1,7 +1,7 @@
 # MLSDemux Docker Image
 # Includes CUDA runtime + pre-built Pod5/HDF5 vendored dependencies
 
-FROM docker.1panel.live/nvidia/cuda:12.0.1-devel-ubuntu20.04
+FROM docker.1panel.live/nvidia/cuda:11.8.0-devel-ubuntu20.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
