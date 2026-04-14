@@ -175,6 +175,11 @@ docker run --rm --gpus all \
     /workspace/input.pod5 -m WDX4_rna004_v1_0 -o /workspace/result.tsv -t 16
 ```
 
+Test on /path/to/MLSDemux:
+```
+docker run --rm --gpus all -v $(pwd):/workspace mlsdemux:latest test/test.pod5 -m WDX2_rna004_v1_0 -p model -o result.tsv -t 16
+```
+
 #### Additional Docker Commands
 
 Show help inside the container:
