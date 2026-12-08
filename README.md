@@ -2,7 +2,7 @@
 
 **MLSDemux** is a GPU-accelerated, multi-scale DTW demultiplexer for nanopore direct-RNA sequencing (dRNA-seq). It identifies the barcode (from [WarpDemux](https://github.com/KleistLab/WarpDemuX)) identity of each read directly from the raw ionic-current signal, using a three-stage progressive Dynamic Time Warping (DTW) pipeline that eliminates the need for base-calling.
 
-MLSDemux demultiplexes nanopore dRNA-seq reads by comparing raw ionic-current signal segments to a library of barcode template signals using GPU-accelerated DTW. The pipeline operates in three progressive stages with increasing signal resolution (s1 < s2 < s3 events). Reads that can be confidently classified at an early stage are not processed further, minimising compute. Classification uses a majority-vote ladder over the top-30 nearest templates, with a configurable strictness factor per stage.
+MLSDemux demultiplexes nanopore dRNA-seq reads by comparing raw ionic-current signal segments to a library of barcode template signals using GPU-accelerated DTW. The pipeline operates in three progressive stages with increasing signal resolution (s1 < s2 < s3 events). Reads that can be confidently classified at an early stage are not processed further, minimising compute. Classification uses a majority-vote ladder over the top-50 nearest templates, with a configurable strictness factor per stage.
 
 ```
 POD5 file
